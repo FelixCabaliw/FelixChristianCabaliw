@@ -5,13 +5,13 @@ BS Information Technology student who loves bringing ideas to life through web d
 ---
 
 ## Education:
--**Tertiary**
+**Tertiary**
 *New Era University*
 *2025 - Present*
--**Secondary**
+**Secondary**
 *Holy Spirit National High School* 
 *2019 - 2025*
--**Primary**
+**Primary**
 *Doña Juana Elementary School*
 *2013 - 2019*
 
@@ -22,10 +22,10 @@ BS Information Technology student who loves bringing ideas to life through web d
 SQL and Relational Databases 101
 
 ## Skill sets:
--**Programming:  HTML, CSS, JavaScript**
--**Databases: IBM DB2 Cloud, SQL**
--**Tools: Lucidchart, Jaspersoft Studio, Eclipse, HTML**
+**Programming:  HTML, CSS, JavaScript**
+**Databases: IBM DB2 Cloud, SQL**
+**Tools: Lucidchart, Jaspersoft Studio, Eclipse, HTML**
 
 ## You may reach me at:
--**LinkedIn: www.linkedin.com/in/felixchristiancabaliw**
--**Email: felixchristiancabaliw@gmail.com**
+**LinkedIn: www.linkedin.com/in/felixchristiancabaliw**
+**Email: felixchristiancabaliw@gmail.com**
